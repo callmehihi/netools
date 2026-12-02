@@ -1,5 +1,5 @@
 #!name=custom_list
-#!desc=Last Updated:2026-11-18
+#!desc=Last Updated: 2026-12-02
 
 [Rule]
 DOMAIN,dl.google.com,PROXY
@@ -18,3 +18,4 @@ DOMAIN-SUFFIX,mcdn.bilivideo.com,REJECT
 DOMAIN-SUFFIX,szbdyd.com,REJECT
 DOMAIN-SUFFIX,mountaintoys.cn,REJECT
 DOMAIN-SUFFIX,niomoney.com,DIRECT
+DOMAIN-SUFFIX,shejiyixia.com,DIRECT
