@@ -19,3 +19,4 @@ DOMAIN-SUFFIX,szbdyd.com,REJECT
 DOMAIN-SUFFIX,mountaintoys.cn,REJECT
 DOMAIN-SUFFIX,niomoney.com,DIRECT
 DOMAIN-SUFFIX,shejiyixia.com,DIRECT
+DOMAIN-SUFFIX,shevdc.com,DIRECT
