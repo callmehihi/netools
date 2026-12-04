@@ -1,5 +1,5 @@
 #!name=custom_list
-#!desc=Last Updated: 2026-12-02
+#!desc=Last Updated: 2026-12-04
 
 [Rule]
 DOMAIN,dl.google.com,PROXY
@@ -20,3 +20,4 @@ DOMAIN-SUFFIX,mountaintoys.cn,REJECT
 DOMAIN-SUFFIX,niomoney.com,DIRECT
 DOMAIN-SUFFIX,shejiyixia.com,DIRECT
 DOMAIN-SUFFIX,shevdc.com,DIRECT
+DOMAIN-SUFFIX,localsend.org,DIRECT
