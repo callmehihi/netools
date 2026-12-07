@@ -1,5 +1,5 @@
 #!name=custom_list
-#!desc=Last Updated: 2026-12-04
+#!desc=Last Updated: 2026-12-07
 
 [Rule]
 DOMAIN,dl.google.com,PROXY
@@ -7,17 +7,20 @@ DOMAIN,tools.google.com,PROXY
 DOMAIN,www.gstatic.com,PROXY
 DOMAIN,fonts.googleapis.com,PROXY
 DOMAIN,fonts.gstatic.com,PROXY
+# DIRECT LIST
 DOMAIN-SUFFIX,xpowers.net,DIRECT
 DOMAIN-SUFFIX,dounanyun.com,DIRECT
 DOMAIN-SUFFIX,timingswim.com,DIRECT
 DOMAIN-SUFFIX,jmzawushe.com,DIRECT
 DOMAIN-SUFFIX,topuoo.com,DIRECT
+DOMAIN-SUFFIX,niomoney.com,DIRECT
+DOMAIN-SUFFIX,shejiyixia.com,DIRECT
+DOMAIN-SUFFIX,shevdc.com,DIRECT
+DOMAIN-SUFFIX,localsend.org,DIRECT
+DOMAIN-SUFFIX,nioext.com,DIRECT
+# REJECT LIST
 DOMAIN-WILDCARD,*pcdn*.biliapi.net,REJECT
 DOMAIN-SUFFIX,mcdn.bilivideo.cn,REJECT
 DOMAIN-SUFFIX,mcdn.bilivideo.com,REJECT
 DOMAIN-SUFFIX,szbdyd.com,REJECT
 DOMAIN-SUFFIX,mountaintoys.cn,REJECT
-DOMAIN-SUFFIX,niomoney.com,DIRECT
-DOMAIN-SUFFIX,shejiyixia.com,DIRECT
-DOMAIN-SUFFIX,shevdc.com,DIRECT
-DOMAIN-SUFFIX,localsend.org,DIRECT
