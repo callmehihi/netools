@@ -1,5 +1,5 @@
 #!name=custom_list
-#!desc=Updated: 2026-12-15
+#!desc=Updated: 2026-12-19
 
 [Rule]
 DOMAIN,dl.google.com,PROXY
