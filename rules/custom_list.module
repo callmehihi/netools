@@ -1,5 +1,5 @@
 #!name=custom_list
-#!desc=Updated: 2026-12-19
+#!desc=Updated: 2026-12-23
 
 [Rule]
 DOMAIN,dl.google.com,PROXY
@@ -20,6 +20,7 @@ DOMAIN-SUFFIX,localsend.org,DIRECT
 DOMAIN-SUFFIX,nioext.com,DIRECT
 DOMAIN-SUFFIX,xpyun.net,DIRECT
 DOMAIN-SUFFIX,gettoken.net,DIRECT
+DOMAIN-SUFFIX,sccncdn.com,DIRECT
 
 # REJECT LIST
 DOMAIN-WILDCARD,*pcdn*.biliapi.net,REJECT
